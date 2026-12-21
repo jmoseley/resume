@@ -2,7 +2,7 @@
   "basics": {
     "name": "Jeremy Moseley",
     "label": "Principal Engineer",
-    "summary": "Jeremy is a focused engineer who is intrigued by the design and architecture of distributed systems. He has experience with distributed systems in Typescript, Go, Scala, and Python, and has spent time in most parts of the stack, doing infrastructure, product work, and front-end, truly a fullstack engineer.",
+    "summary": "Principal Engineer focused on building winning AI developer experiences. Combines product judgment with deep full-stack and distributed-systems experience to turn emerging AI capabilities into compelling products. Most recently building GitHub Copilot across the CLI and app.",
     "phone": "1-415-926-1955",
     "email": "jeremy@moseley.dev",
     "image": "https://www.gravatar.com/avatar/33c87bde1a717438733d586015086217a884d051a14039ddc63e6057986bfd4c?size=512",
@@ -26,15 +26,14 @@
   },
   "work": [
     {
-      "company": "Microsoft",
-      "website": "https://www.microsoft.com",
+      "company": "GitHub",
+      "website": "https://github.com",
       "position": "Principal Engineer",
       "startDate": "2025-10-20",
-      "summary": "Working on the Core AI team, focusing on Copilot coding agents to improve their functionality and performance.",
+      "summary": "Building GitHub Copilot AI experiences, with a focus on creating products developers choose and rely on.",
       "highlights": [
-        "Leading development of advanced Copilot coding agent capabilities",
-        "Improving agent performance and reliability at scale",
-        "Driving innovation in AI-assisted software development"
+        "Built GitHub Copilot CLI from November 2025 to February 2026.",
+        "Building the GitHub Copilot app since February 2026."
       ]
     },
     {
